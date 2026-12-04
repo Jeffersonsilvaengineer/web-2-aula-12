@@ -1,0 +1,14 @@
+AULA 12 - SISTEMA DE ENTREGAS
+1. Inicie Apache e MySQL no XAMPP.
+2. Abra http://localhost/phpmyadmin e importe banco.sql na tela inicial do servidor.
+3. Copie a pasta entregas para C:\xampp\htdocs.
+4. Abra http://localhost/entregas/.
+5. Cadastre um consumidor e um entregador pelo site.
+6. Para criar o gerente manualmente, abra sistema_entregas no phpMyAdmin, clique SQL, copie o comando de gerente.sql e execute uma única vez.
+Gerente de teste: gerente@teste.com / 123456.
+7. Entre como consumidor e solicite uma entrega. Confira Minhas solicitações.
+8. Entre como entregador, aceite e marque como entregue. Confira o status como consumidor.
+9. Crie outras entregas para testar filtro, cancelamento e exclusão pelo gerente.
+10. Teste sair e acesso a páginas de outro perfil.
+Unidades adotadas: cm e kg. Cancelamento usa status cancelado. Somente pedidos disponíveis ou em rota podem ser cancelados.
+SHA-256 foi usado conforme o exercício, não é adequado para armazenamento de senhas em produção. Use apenas dados fictícios localmente.
